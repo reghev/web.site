@@ -4,18 +4,18 @@ import Navigation from '@/components/Navigation'
 import Waves from '@/components/Waves'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import ShinyText from '@/components/ShinyText'
-import Stack from '@/components/Stack'
+import DepthCarousel from '@/components/DepthCarousel';
 
 export default function About() {
-  const images = [
-  'A:\web.site\public\images\projectcards\stasis1.png',
-  'A:\web.site\public\images\projectcards\stasis2.png',
-  'A:\web.site\public\images\projectcards\stasis3.png',
-  'A:\web.site\public\images\projectcards\stasis4.png',
-  'A:\web.site\public\images\projectcards\stasis5.png',
-  'A:\web.site\public\images\projectcards\stasis6.png',
-  'A:\web.site\public\images\projectcards\stasis7.png',
-];
+  const items = [
+    { image: 'A:\web.site\public\images\projectcards\stasis1.png', alt: 'one' }.
+ { image: 'A:\web.site\public\images\projectcards\stasis2.png', alt: 'two' },
+    { image: 'A:\web.site\public\images\projectcards\stasis3.png', alt: 'three' },
+    { image: 'A:\web.site\public\images\projectcards\stasis4.png', alt: 'four' },
+    { image: 'A:\web.site\public\images\projectcards\stasis5.png', alt: 'five' },
+    { image: 'A:\web.site\public\images\projectcards\stasis6.png', alt: 'six' },
+    { image: 'A:\web.site\public\images\projectcards\stasis7.png', alt: 'seven' },
+  ];
 
   return (
     <div className="h-full bg-black relative font-mono">
@@ -52,24 +52,28 @@ export default function About() {
               />
             </div>
 
-            <div style={{ width: 230, height: 230 }}>
-              <Stack
-                layout="fan"
-                sendToBackOnClick={false}
-                cards={images.map((src, i) => <img key={src} src={src} alt={`Card ${i + 1}`} />)}
-                visible={4}
-                spread={0.5}
-                depth={0.5}
-                radius={16}
-                frame={0}
-                frameColor="#ffffff"
-                shadow
-                tilt={30}
-                threshold={90}
-                speed={1}
+            <div style={{ height: '500px', position: 'relative' }}>
+              <DepthCarousel
+                items={items}
+                depth={220}
+                spread={90}
+                tilt={22}
+                tiltDirection="right"
+                perspective={1400}
+                visibleCards={4}
+                falloff={0.2}
+                blur={6}
                 autoplay={false}
-                autoplayDelay={3000}
-                pauseOnHover={false}
+                loop
+                cardWidth={300}
+                cardHeight={380}
+                radius={18}
+                tint="#05060a"
+                duration={700}
+                ease="power3.out"
+                autoplayDelay={3200}
+                showControls
+                showIndicators
               />
             </div>
 
