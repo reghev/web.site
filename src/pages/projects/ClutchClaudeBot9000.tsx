@@ -7,16 +7,15 @@ import ShinyText from '@/components/ShinyText'
 import DepthCarousel from '@/components/DepthCarousel';
 
 export default function About() {
-  const items = [
-    { image: 'A:\\web.site\\public\\images\\projectcards\\stasis1.png', alt: 'one' },
-    { image: '/images/projectcards/stasis2.png', alt: 'two' },
-    { image: '/images/projectcards/stasis3.png', alt: 'three' },
-    { image: '/images/projectcards/stasis4.png', alt: 'four' },
-    { image: '/images/projectcards/stasis5.png', alt: 'five' },
-    { image: '/images/projectcards/stasis6.png', alt: 'six' },
-    { image: '/images/projectcards/stasis7.png', alt: 'seven' },
-  ];
-
+const items = [
+  { image: '/images/projectcards/stasis1.png', alt: 'one' },
+  { image: '/images/projectcards/stasis2.png', alt: 'two' },
+  { image: '/images/projectcards/stasis3.png', alt: 'three' },
+  { image: '/images/projectcards/stasis4.png', alt: 'four' },
+  { image: '/images/projectcards/stasis5.png', alt: 'five' },
+  { image: '/images/projectcards/stasis6.png', alt: 'six' },
+  { image: '/images/projectcards/stasis7.png', alt: 'seven' },
+];
   return (
     <div className="h-full bg-black relative font-mono">
       <Navigation />
