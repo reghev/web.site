@@ -46,7 +46,7 @@ export default function About() {
 
             <AnimatedContent distance={60} duration={0.8} delay={0.2}>
               <img
-                src="/images/reality1.webp"
+                src="/images/projectcards/reality1.webp"
                 alt="reality"
                 className="w-full rounded-3xl shadow-2xl mb-12"
               />

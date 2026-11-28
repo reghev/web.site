@@ -46,7 +46,7 @@ export default function About() {
 
             <AnimatedContent distance={60} duration={0.8} delay={0.2}>
               <img
-                src="/images/stasis2.jpeg"
+                src="/images/projectcards/stasis2.jpeg"
                 alt="ClutchClaudeBot9000"
                 className="w-full rounded-3xl shadow-2xl mb-12"
               />

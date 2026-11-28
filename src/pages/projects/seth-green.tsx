@@ -47,17 +47,17 @@ export default function About() {
 
             <AnimatedContent distance={60} duration={0.8} delay={0.2}>
               <img
-                src="/images/dinosaur.png"
+                src="/images/projectcards/dinosaur.png"
                 alt="solder"
                 className="w-full rounded-3xl shadow-2xl mb-12"
               />
               <img
-                src="/images/solder2.png"
+                src="/images/projectcards/solder2.png"
                 alt="solder"
                 className="w-full rounded-3xl shadow-2xl mb-12"
               />
               <img
-                src="/images/solder3.png"
+                src="/images/projectcards/solder3.png"
                 alt="solder"
                 className="w-full rounded-3xl shadow-2xl mb-12"
               />
