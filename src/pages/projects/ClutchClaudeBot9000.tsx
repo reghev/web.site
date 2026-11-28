@@ -46,7 +46,7 @@ export default function About() {
 
             <AnimatedContent distance={60} duration={0.8} delay={0.2}>
               <img
-                src="/images/projectcards/stasis2.jpeg"
+                src="/images/projectcards/stasis2.jpg"
                 alt="ClutchClaudeBot9000"
                 className="w-full rounded-3xl shadow-2xl mb-12"
               />
@@ -57,7 +57,7 @@ export default function About() {
                 <Card className="bg-black border-2 border-white">
                   <CardContent className="space-y-6">
 
-                    <div className="prose prose-lg max-w-none">
+                    <div className="prose prose-lg max-w-none font-mono">
                       <CardHeader>
                         <CardTitle className="text-3xl text-white font-mono">About this project</CardTitle>
                       </CardHeader>
