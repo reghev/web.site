@@ -1,5 +1,4 @@
 import { SplitText } from '@/components/ui/split-text'
-import AnimatedContent from '@/components/ui/animated-content'
 import Footer from '@/components/Footer'
 import Navigation from '@/components/Navigation'
 import Waves from '@/components/Waves'
@@ -29,10 +28,9 @@ export default function About() {
 
         <div className="pt-32 pb-20 px-8">
           <div className="max-w-4xl mx-auto">
-            <AnimatedContent distance={60} duration={0.8}>
               <div className=" flex items-center justify-center mt-24 mb-12">
                 <div className="text-5xl border-2 border-white rounded-xl p-4 bg-black/50">
-                  <SplitText text="seth-green" className="font-bold text-white" />
+                  <SplitText text="seth-green" className="font-bold text-white font-mono" />
                 </div>
               </div>
              <div className="text-2xl md:text-3xl font-medium mb-12">
@@ -43,9 +41,7 @@ export default function About() {
                   className="text-2xl md:text-3xl"
                 />
               </div>
-            </AnimatedContent>
 
-            <AnimatedContent distance={60} duration={0.8} delay={0.2}>
               <img
                 src="/images/projectcards/dinosaur.png"
                 alt="solder"
@@ -61,9 +57,8 @@ export default function About() {
                 alt="solder"
                 className="w-full rounded-3xl shadow-2xl mb-12"
               />
-            </AnimatedContent>
 
-            <AnimatedContent distance={60} duration={0.8} delay={0.4}>
+
               <div className="max-w-4xl mx-auto p-8">
                 <Card className="bg-black border-2 border-white">
                   <CardContent className="space-y-6">
@@ -95,7 +90,6 @@ export default function About() {
                   </CardContent>
                 </Card>
               </div>
-            </AnimatedContent>
           </div>
         </div>
      <Footer></Footer>
