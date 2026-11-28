@@ -29,7 +29,7 @@ export default function About() {
           <div className="max-w-4xl mx-auto">
               <div className=" flex items-center justify-center mt-24 mb-12">
                 <div className="text-5xl border-2 border-white rounded-xl p-4 bg-black/50">
-                  <SplitText text="WHYISTHETVTURNINGOFF" className="font-bold text-white" />
+                  <SplitText text="flipper-1" className="font-bold text-white font-mono" />
                 </div>
               </div>
             <div className="text-2xl md:text-3xl font-medium mb-12">
@@ -42,8 +42,8 @@ export default function About() {
               </div>
 
               <img
-                src="/images/projectcards/WHYISTHETVTURNINGOFF.png"
-                alt="WHYISTHETVTURNINGOFF"
+                src="/images/projectcards/flipper-1.png"
+                alt="flipper-1"
                 className="w-full rounded-3xl shadow-2xl mb-12"
               />
 

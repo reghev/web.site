@@ -43,11 +43,6 @@ export default function About() {
               </div>
 
               <img
-                src="/images/projectcards/dinosaur.png"
-                alt="solder"
-                className="w-full rounded-3xl shadow-2xl mb-12"
-              />
-              <img
                 src="/images/projectcards/solder2.png"
                 alt="solder"
                 className="w-full rounded-3xl shadow-2xl mb-12"

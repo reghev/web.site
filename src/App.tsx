@@ -8,7 +8,7 @@ import Shhh from './pages/shhh'
 import Now from './pages/nav bar/Now'
 import Projects from './pages/nav bar/projects'
 import Raghavbeer from './pages/projects/raghavdotbeer'
-import WHYISTHETVTURNINGOFF from './pages/projects/WHYISTHETVTURNINGOFF'
+import Flipperminus1 from './pages/projects/flipper-1'
 import ClutchClaudeBot9000 from './pages/projects/ClutchClaudeBot9000'
 import Liedetector from './pages/projects/liedetector'
 import Photodome from './pages/nav bar/photodome'
@@ -29,7 +29,7 @@ function App() {
         <Route path="/now" element={<Now />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/project/raghavdotbeer" element={<Raghavbeer />} />
-        <Route path="/project/WHYISTHETVTURNINGOFF" element={<WHYISTHETVTURNINGOFF />} />
+        <Route path="/project/flipper-1" element={<Flipperminus1 />} />
         <Route path="/project/ClutchClaudeBot9000" element={<ClutchClaudeBot9000 />} />
         <Route path="/project/liedetector" element={<Liedetector />} />
         <Route path="/photodome" element={<Photodome />} />
