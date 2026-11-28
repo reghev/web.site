@@ -8,7 +8,7 @@ import ShinyText from '@/components/ShinyText'
 
 export default function About() {
   return (
-    <div className="h-full bg-black relative">
+    <div className="h-full bg-black relative font-mono">
       <Navigation />
       <div className="fixed inset-0 pointer-events-none">
                 <Waves
