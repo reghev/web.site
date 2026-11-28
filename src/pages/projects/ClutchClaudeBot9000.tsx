@@ -8,7 +8,7 @@ import DepthCarousel from '@/components/DepthCarousel';
 
 export default function About() {
   const items = [
-    { image: '/images/projectcards/stasis1.png', alt: 'one' },
+    { image: 'A:\\web.site\\public\\images\\projectcards\\stasis1.png', alt: 'one' },
     { image: '/images/projectcards/stasis2.png', alt: 'two' },
     { image: '/images/projectcards/stasis3.png', alt: 'three' },
     { image: '/images/projectcards/stasis4.png', alt: 'four' },
