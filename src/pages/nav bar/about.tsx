@@ -37,8 +37,8 @@ export default function about() {
         </section>
             <img
               src="/images/MISSING.png"
-              alt="ClutchClaudeBot9000"
-              className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+              alt="logo"
+              className="w-40 h-40 mb-8 border-2 border-white"
             />
         <section className="pb-32 px-8">
           <div className="max-w-4xl mx-auto">
