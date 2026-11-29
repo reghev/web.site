@@ -35,7 +35,11 @@ export default function about() {
             </h1>
           </div>
         </section>
-
+            <img
+              src="/images/MISSING.png"
+              alt="ClutchClaudeBot9000"
+              className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+            />
         <section className="pb-32 px-8">
           <div className="max-w-4xl mx-auto">
             <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-3xl p-10">
