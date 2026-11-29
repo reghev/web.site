@@ -81,6 +81,11 @@ export default function About() {
             <Button asChild variant="outline" className="font-mono flex-1 border border-white/20 text-white hover:bg-white hover:text-black rounded-full transition-all font-mono">
               <Link to="https://raghav.beer">Demo!</Link>
             </Button>
+                              <Button asChild className="font-mono flex-1 bg-white text-black hover:bg-gray-200 rounded-full transition-all">
+                    <a href="https://github.com/reghev/thebeginningoftheend" target="_blank" rel="noopener noreferrer font-mono">
+                      GitHub
+                    </a>
+                  </Button>
           </div>
         </div>
         <Footer></Footer>
