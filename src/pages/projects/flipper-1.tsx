@@ -34,7 +34,7 @@ export default function About() {
               </div>
             <div className="text-2xl md:text-3xl font-medium mb-12">
                 <ShinyText
-                  text=""
+                  text="flipper zeros f student cousin"
                   disabled={false}
                   speed={5}
                   className="text-2xl md:text-3xl"
@@ -48,7 +48,7 @@ export default function About() {
               />
 
               <div className="max-w-4xl mx-auto p-8">
-                <Card className="bg-black border-2 border-white">
+                <Card className="bg-black/50 border-2 border-white">
                   <CardContent className="space-y-6">
 
                     <div className="prose prose-lg max-w-none">
@@ -56,14 +56,14 @@ export default function About() {
                         <CardTitle className="text-3xl text-white">About this project</CardTitle>
                       </CardHeader>
                       <p className="text-lg text-white">
-                        This was for something for sure I have no clue why but one of my friends asked me to bring a tv remote to class and turn off the teachers tv but instead of that I said ill just make a PCB with the same off switch, so i tried and never ended up finishing it
+                        A super basic pcb with a button and an IR light that made tvs turn off that I also burned because I didn't like the way i made it cause it was supa jank
                       </p>
 
                       <CardHeader>
                         <CardTitle className="text-3xl text-white">What does it do?</CardTitle>
                       </CardHeader>
                       <p className="text-lg text-white">
-                        Turn off tvs
+                          Turn off tvs
                       </p>
 
                       <CardHeader>

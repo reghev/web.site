@@ -80,7 +80,7 @@ export default function About() {
             />
 
             <div className="max-w-4xl mx-auto p-8">
-              <Card className="bg-black border-2 border-white">
+              <Card className="bg-black/50 border-2 border-white">
                 <CardContent className="space-y-6">
 
                   <div className="prose prose-lg max-w-none font-mono">
