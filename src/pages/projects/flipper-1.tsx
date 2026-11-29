@@ -70,7 +70,7 @@ export default function About() {
                         <CardTitle className="text-3xl text-white">what would you change?</CardTitle>
                       </CardHeader>
                       <ul className="list-disc list-inside text-white text-lg space-y-2 mb-6">
-                        <li>Building it</li>
+                        <li>Building it again</li>
                         <li>making the pcb look funny </li>
                         <li>making it have really nice soldering and look really put together and not jank</li>
                       </ul>

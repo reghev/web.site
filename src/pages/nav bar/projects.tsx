@@ -93,7 +93,7 @@ export default function Projects() {
                     src="/images/projectcards/stasis2.jpg"
                     alt="Clutch ClaudeBot9000"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onClick={() => setSelectedImage("/images/stasis2.jpg")}
+                    onClick={() => setSelectedImage("/images/projectcards/stasis2.jpg")}
                   />
                 </div>
                 <CardHeader>
@@ -122,7 +122,7 @@ export default function Projects() {
                     src="/images/projectcards/flipper-1.png"
                     alt="WHYISTHETVTURNINGOFF"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onClick={() => setSelectedImage("/images/flipper-1.png")}
+                    onClick={() => setSelectedImage("/images/projectcards/flipper-1.png")}
                   />
                 </div>
                 <CardHeader>
@@ -152,17 +152,17 @@ export default function Projects() {
                     src="/images/projectcards/raghav.beer.png"
                     alt="raghav.beer"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onClick={() => setSelectedImage("/images/raghav.beer.png")}
+                    onClick={() => setSelectedImage("/images/projectcards/raghav.beer.png")}
                   />
                 </div>
                 <CardHeader>
                   <CardTitle className="text-xl text-white">raghav.beer</CardTitle>
                   <CardDescription className="text-sm text-gray-400 font-mono">
-                    One of my projects for Terra
+                    Website that counts down until i turn 21
                   </CardDescription>
                 </CardHeader>
                 <CardFooter className="flex gap-2">
-                  <Button asChild className="font-mo Wow, this my goodness gracious just all the brown sugar melting into that cara it's also got such like this kind of nineteen sixties you know can pineapple canned marichino cherries perfect yep truly truly perfect wow this is the wish bite did you know that I had a friend whono flex-1 bg-white text-black hover:bg-gray-200 rounded-full transition-all">
+                  <Button asChild className="font-mono flex-1 bg-white text-black hover:bg-gray-200 rounded-full transition-all">
                     <a href="https://github.com/reghev/thebeginningoftheend" target="_blank" rel="noopener noreferrer font-mono">
                       GitHub
                     </a>
@@ -187,7 +187,7 @@ export default function Projects() {
                     src="/images/projectcards/pathfinder1.png"
                     alt="Pathfinder"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onClick={() => setSelectedImage("/images/pathfinder1.png")}
+                    onClick={() => setSelectedImage("/images/projectcards/pathfinder1.png")}
                   />
                 </div>
                 <CardHeader>
@@ -217,7 +217,7 @@ export default function Projects() {
                     src="/images/projectcards/reality1.webp"
                     alt="Reality"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onClick={() => setSelectedImage("/images/reality1.webp")}
+                    onClick={() => setSelectedImage("/images/projectcards/reality1.webp")}
                   />
                 </div>
                 <CardHeader>
@@ -247,7 +247,7 @@ export default function Projects() {
                     src="/images/projectcards/solder1.png"
                     alt="Solder"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onClick={() => setSelectedImage("/images/solder1.png")}
+                    onClick={() => setSelectedImage("/images/projectcards/solder1.png")}
                   />
                 </div>
                 <CardHeader>
@@ -276,7 +276,7 @@ export default function Projects() {
                     src="/images/projectcards/web.site.png"
                     alt="raghav.beer"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onClick={() => setSelectedImage("/images/raghav.beer.png")}
+                    onClick={() => setSelectedImage("/images/projectcards/web.site.png")}
                   />
                 </div>
                 <CardHeader>
