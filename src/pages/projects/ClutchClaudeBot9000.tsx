@@ -44,37 +44,37 @@ export default function About() {
             </div>
 
             <img 
-            src="/images/projects/stasis1.jpg"
+            src="/images/projectcards/stasis1.jpg"
             alt="ClutchClaudeBot9000"
             className="w-full h-auto rounded-lg mb-8 border-2 border-white"
             />
            <img 
-            src="/images/projects/stasis2.jpg"
+            src="/images/projectcards/stasis2.jpg"
             alt="ClutchClaudeBot9000"
             className="w-full h-auto rounded-lg mb-8 border-2 border-white"
             />
             <img 
-            src="/images/projects/stasis3.jpg"
+            src="/images/projectcards/stasis3.jpg"
             alt="ClutchClaudeBot9000"
             className="w-full h-auto rounded-lg mb-8 border-2 border-white"
             />
                         <img 
-            src="/images/projects/stasis4.jpg"
+            src="/images/projectcards/stasis4.jpg"
             alt="ClutchClaudeBot9000"
             className="w-full h-auto rounded-lg mb-8 border-2 border-white"
             />
                         <img 
-            src="/images/projects/stasis5.jpg"
+            src="/images/projectcards/stasis5.jpg"
             alt="ClutchClaudeBot9000"
             className="w-full h-auto rounded-lg mb-8 border-2 border-white"
             />
                         <img 
-            src="/images/projects/stasis6.jpg"
+            src="/images/projectcards/stasis6.jpg"
             alt="ClutchClaudeBot9000"
             className="w-full h-auto rounded-lg mb-8 border-2 border-white"
             />
                         <img 
-            src="/images/projects/stasis7.jpg"
+            src="/images/projectcards/stasis7.jpg"
             alt="ClutchClaudeBot9000"
             className="w-full h-auto rounded-lg mb-8 border-2 border-white"
             />
