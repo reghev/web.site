@@ -269,6 +269,38 @@ export default function Projects() {
               </Card>
 
 
+              <Card className="border border-white/10 shadow-xl transition-all duration-300 rounded-2xl overflow-hidden bg-black/50 backdrop-blur-sm hover:border-white/30 hover:-translate-y-1 group">
+                <div className="aspect-[4/3] overflow-hidden">
+                  <ImageWithLoader
+                    src="/images/projectcards/liedetector.png"
+                    alt="Solder"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    onClick={() => setSelectedImage("/images/projectcards/liedetector.png")}
+                  />
+                </div>
+                <CardHeader>
+                  <CardTitle className="text-xl text-white font-mono ">lie detector</CardTitle>
+                  <CardDescription className="text-sm text-gray-400 font-mono ">
+                    project for stasis i think
+                  </CardDescription>
+                </CardHeader>
+                <CardFooter className="flex gap-2 font-mono ">
+                  <Button asChild className="font-mono flex-1 bg-white text-black hover:bg-gray-200 rounded-full transition-all">
+                    <a href="https://github.com/reghev/awesome-lie-detector" target="_blank" rel="noopener noreferrer">
+                      GitHub
+                    </a>
+                  </Button>
+                  <Button asChild variant="outline" className="font-mono flex-1 border border-white/20 text-white hover:bg-white hover:text-black rounded-full transition-all">
+                    <Link to="/project/liedetector">Details</Link>
+                  </Button>
+                </CardFooter>
+              </Card>
+
+
+
+
+
+
 
               <Card className="border border-white/10 shadow-xl transition-all duration-300 rounded-2xl overflow-hidden bg-black/50 backdrop-blur-sm hover:border-white/30 hover:-translate-y-1 group">
                 <div className="aspect-[4/3] overflow-hidden">

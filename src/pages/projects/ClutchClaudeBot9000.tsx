@@ -4,6 +4,7 @@ import Navigation from '@/components/Navigation'
 import Waves from '@/components/Waves'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import ShinyText from '@/components/ShinyText'
+import { Button } from '@/components/ui/button'
 
 
 export default function About() {
@@ -110,6 +111,11 @@ export default function About() {
                 </CardContent>
               </Card>
             </div>
+            <Button asChild className="font-mono flex-1 bg-white text-black hover:bg-gray-200 rounded-full transition-all">
+              <a href="https://github.com/Dynix7/Stasis-Project" target="_blank" rel="noopener noreferrer">
+                GitHub
+              </a>
+            </Button>
           </div>
         </div>
         <Footer></Footer>
