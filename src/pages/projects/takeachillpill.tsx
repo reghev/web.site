@@ -5,7 +5,6 @@ import Waves from '@/components/Waves'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import ShinyText from '@/components/ShinyText'
 import { Button } from '@/components/ui/button'
-import { Link } from 'react-router-dom'
 
 export default function About() {
   return (
@@ -80,6 +79,11 @@ export default function About() {
                   </CardContent>
                 </Card>
               </div>
+                                <Button asChild className="font-mono flex-1 bg-white text-black hover:bg-gray-200 rounded-full transition-all">
+                    <a href="https://github.com/reghev/seth-blue" target="_blank" rel="noopener noreferrer">
+                      GitHub
+                    </a>
+                  </Button>
           </div>
         </div>
      <Footer></Footer>
