@@ -4,18 +4,10 @@ import Navigation from '@/components/Navigation'
 import Waves from '@/components/Waves'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import ShinyText from '@/components/ShinyText'
-import DepthCarousel from '@/components/DepthCarousel';
+
 
 export default function About() {
-const items = [
-  { image: 'A:\web.site\public\images\projectcards\stasis1.jpg', alt: 'one' },
-  { image: 'A:\web.site\public\images\projectcards\stasis2.jpg', alt: 'two' },
-  { image: 'A:\web.site\public\images\projectcards\stasis3.jpg', alt: 'three' },
-  { image: '/images/projectcards/stasis4.png', alt: 'four' },
-  { image: '/images/projectcards/stasis5.png', alt: 'five' },
-  { image: '/images/projectcards/stasis6.png', alt: 'six' },
-  { image: '/images/projectcards/stasis7.png', alt: 'seven' },
-];
+
   return (
     <div className="h-full bg-black relative font-mono">
       <Navigation />
@@ -51,30 +43,41 @@ const items = [
               />
             </div>
 
-            <div style={{ height: '500px', position: 'relative' }}>
-              <DepthCarousel
-                items={items}
-                depth={220}
-                spread={90}
-                tilt={22}
-                tiltDirection="right"
-                perspective={1400}
-                visibleCards={4}
-                falloff={0.2}
-                blur={6}
-                autoplay={false}
-                loop
-                cardWidth={300}
-                cardHeight={380}
-                radius={18}
-                tint="#05060a"
-                duration={700}
-                ease="power3.out"
-                autoplayDelay={3200}
-                showControls
-                showIndicators
-              />
-            </div>
+            <img 
+            src="/images/projects/stasis1.jpg"
+            alt="ClutchClaudeBot9000"
+            className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+            />
+           <img 
+            src="/images/projects/stasis2.jpg"
+            alt="ClutchClaudeBot9000"
+            className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+            />
+            <img 
+            src="/images/projects/stasis3.jpg"
+            alt="ClutchClaudeBot9000"
+            className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+            />
+                        <img 
+            src="/images/projects/stasis4.jpg"
+            alt="ClutchClaudeBot9000"
+            className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+            />
+                        <img 
+            src="/images/projects/stasis5.jpg"
+            alt="ClutchClaudeBot9000"
+            className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+            />
+                        <img 
+            src="/images/projects/stasis6.jpg"
+            alt="ClutchClaudeBot9000"
+            className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+            />
+                        <img 
+            src="/images/projects/stasis7.jpg"
+            alt="ClutchClaudeBot9000"
+            className="w-full h-auto rounded-lg mb-8 border-2 border-white"
+            />
 
             <div className="max-w-4xl mx-auto p-8">
               <Card className="bg-black border-2 border-white">
