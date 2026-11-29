@@ -126,7 +126,7 @@ export default function Projects() {
                   />
                 </div>
                 <CardHeader>
-                  <CardTitle className="text-xl text-white font-mono">WHYISTHETVTURNINGOFF</CardTitle>
+                  <CardTitle className="text-xl text-white font-mono">flipper-1</CardTitle>
                   <CardDescription className="text-sm text-gray-400 font-mono">
                     Something I made for something I guess
                   </CardDescription>
@@ -138,7 +138,7 @@ export default function Projects() {
                     </a>
                   </Button>
                   <Button asChild variant="outline" className=" font-mono flex-1 border border-white/20 text-white hover:bg-white hover:text-black rounded-full transition-all">
-                    <Link to="/project/WHYISTHETVTURNINGOFF">Details</Link>
+                    <Link to="/project/flipper-1">Details</Link>
                   </Button>
                 </CardFooter>
               </Card>
