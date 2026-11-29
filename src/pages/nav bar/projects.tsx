@@ -119,10 +119,10 @@ export default function Projects() {
               <Card className="border border-white/10 shadow-xl transition-all duration-300 rounded-2xl overflow-hidden bg-black/50 backdrop-blur-sm hover:border-white/30 hover:-translate-y-1 group">
                 <div className="aspect-[4/3] overflow-hidden">
                   <ImageWithLoader
-                    src="/images/projectcards/WHYISTHETVTURNINGOFF.png"
+                    src="/images/projectcards/flipper-1.png"
                     alt="WHYISTHETVTURNINGOFF"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    onClick={() => setSelectedImage("/images/WHYISTHETVTURNINGOFF.png")}
+                    onClick={() => setSelectedImage("/images/flipper-1.png")}
                   />
                 </div>
                 <CardHeader>
