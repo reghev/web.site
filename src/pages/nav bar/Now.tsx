@@ -2,6 +2,7 @@ import Waves from '../../components/Waves';
 import Navigation from '../../components/Navigation';
 import Footer from '../../components/Footer'
 import LineSidebar from '../../components/LineSidebar';
+import { GithubPushFeed } from '../../components/GithubPushFeed';
 
 export default function Now() {
   return (
@@ -21,11 +22,6 @@ export default function Now() {
           yGap={40}
         />
       </div>
-
-      <div className="relative z-10">
-        <Navigation />
-      </div>
-
       <LineSidebar
         items={['30/11/2026',]}
         accentColor="#A855F7"
@@ -45,6 +41,12 @@ export default function Now() {
         defaultActive={0}
         onItemClick={(index, label) => console.log(index, label)}
       />
+      <div className="relative z-10">
+        <Navigation />
+      </div>
+      
+      <GithubPushFeed username="reghev" />
+
       <Footer />
     </div>
   );
