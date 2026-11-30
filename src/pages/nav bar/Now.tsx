@@ -1,6 +1,8 @@
 import Waves from '../../components/Waves';
 import Navigation from '../../components/Navigation';
 import Footer from '../../components/Footer'
+import LineSidebar from '../../components/LineSidebar';
+
 export default function Now() {
   return (
     <div className="min-h-screen bg-black relative overflow-hidden">
@@ -20,11 +22,30 @@ export default function Now() {
         />
       </div>
 
-        <div className="relative z-10">
-          <Navigation />
-        </div>
+      <div className="relative z-10">
+        <Navigation />
+      </div>
 
-    <Footer />
+      <LineSidebar
+        items={['30/11/2026',]}
+        accentColor="#A855F7"
+        textColor="#c4c4c4"
+        markerColor="#6c6c6c"
+        showMarker
+        proximityRadius={100}
+        maxShift={30}
+        falloff="sharp"
+        markerLength={60}
+        markerGap={0}
+        tickScale={0}
+        scaleTick
+        itemGap={48}
+        fontSize={1.1}
+        smoothing={100}
+        defaultActive={0}
+        onItemClick={(index, label) => console.log(index, label)}
+      />
+      <Footer />
     </div>
   );
 }
