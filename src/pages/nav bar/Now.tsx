@@ -25,7 +25,7 @@ export default function Now() {
         />
       </div>
 
-      <div className="relative z-10 w-full">
+      <div className="relative z-10">
         <Navigation />
       </div>
 
@@ -34,7 +34,7 @@ export default function Now() {
           <div className="flex items-center shrink-0">
             <LineSidebar
               items={items}
-              accentColor="#A855F7"
+              accentColor="#ffffff"
               textColor="#c4c4c4"
               markerColor="#6c6c6c"
               showMarker
@@ -54,14 +54,21 @@ export default function Now() {
           </div>
 
           <div className="flex-1 flex flex-col items-center justify-center gap-[48px] pl-6">
+            <div
+              className="flex items-center justify-center w-full max-w-2xl min-h-[140px] rounded-xl border border-zinc-800/80 bg-zinc-950/75 backdrop-blur-md p-6 shadow-2xl"
+            >
+              <h1 className="text-4xl font-bold text-white text-center font-mono">
+                now
+              </h1>
+              <p>
 
-              <div
-                className="flex items-center justify-center w-full max-w-2xl min-h-[140px] rounded-xl border border-zinc-800/80 bg-zinc-950/75 backdrop-blur-md p-6 shadow-2xl"
-               >
+              </p>
 
-              </div>
-
+            </div>
           </div>
+
+
+
         </div>
       </main>
 
