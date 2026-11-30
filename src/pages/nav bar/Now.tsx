@@ -2,7 +2,7 @@ import Waves from '../../components/Waves';
 import Navigation from '../../components/Navigation';
 import Footer from '../../components/Footer';
 import LineSidebar from '../../components/LineSidebar';
-import { GithubPushFeed } from '../../components/GithubPushFeed';
+
 
 export default function Now() {
   const items = ['30/11/2026'];
