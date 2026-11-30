@@ -7,6 +7,7 @@ import { GithubPushFeed } from '../../components/GithubPushFeed';
 export default function Now() {
   return (
     <div className="min-h-screen bg-black relative overflow-hidden">
+    <div className="relative z-10">
 
 
 
@@ -50,12 +51,12 @@ export default function Now() {
 
 
 
-      <div className="relative z-10">
+      
         <Navigation />
-      </div>
+
 
       <GithubPushFeed username="reghev" />
-      <div className="relative z-10">
+
         <Footer />
       </div>
     </div>
