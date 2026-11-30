@@ -1,6 +1,6 @@
 import Waves from '../../components/Waves';
-import GithubPushFeed from '../../components/GithubPushFeed';
-
+import Navigation from '../../components/Navigation';
+import Footer from '../../components/Footer'
 export default function Now() {
   return (
     <div className="min-h-screen bg-black relative overflow-hidden">
@@ -20,9 +20,11 @@ export default function Now() {
         />
       </div>
 
-      <div className="relative z-10 max-w-2xl mx-auto px-6 py-16">
-        <GithubPushFeed username="reghev" />
-      </div>
+        <div className="relative z-10">
+          <Navigation />
+        </div>
+
+    <Footer />
     </div>
   );
 }
