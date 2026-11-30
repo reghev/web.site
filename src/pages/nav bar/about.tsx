@@ -38,7 +38,7 @@ export default function about() {
             <img
               src="/images/MISSING.png"
               alt="logo"
-              className="w-40 h-40 mb-8 border-2 border-white"
+              className="w-40 h-40 mb-8 border-2 flex-center justify-center mx-auto"
             />
         <section className="pb-32 px-8">
           <div className="max-w-4xl mx-auto">
