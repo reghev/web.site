@@ -7,6 +7,9 @@ import { GithubPushFeed } from '../../components/GithubPushFeed';
 export default function Now() {
   return (
     <div className="min-h-screen bg-black relative overflow-hidden">
+
+
+
       <div className="fixed inset-0 pointer-events-none z-0">
         <Waves
           lineColor="#0F0F0F"
@@ -22,6 +25,9 @@ export default function Now() {
           yGap={40}
         />
       </div>
+
+
+
       <LineSidebar
         items={['30/11/2026',]}
         accentColor="#A855F7"
@@ -41,13 +47,17 @@ export default function Now() {
         defaultActive={0}
         onItemClick={(index, label) => console.log(index, label)}
       />
+
+
+
       <div className="relative z-10">
         <Navigation />
       </div>
-      
-      <GithubPushFeed username="reghev" />
 
-      <Footer />
+      <GithubPushFeed username="reghev" />
+      <div className="relative z-10">
+        <Footer />
+      </div>
     </div>
   );
 }
