@@ -56,7 +56,6 @@ export default function Now() {
           <div className="flex-1 flex flex-col items-center justify-center gap-[48px] pl-6">
 
               <div
-                key={item}
                 className="flex items-center justify-center w-full max-w-2xl min-h-[140px] rounded-xl border border-zinc-800/80 bg-zinc-950/75 backdrop-blur-md p-6 shadow-2xl"
                >
 
