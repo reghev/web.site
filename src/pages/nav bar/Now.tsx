@@ -37,10 +37,11 @@ export default function Now() {
               accentColor="#ffffff"
               textColor="#c4c4c4"
               markerColor="#6c6c6c"
+              showIndex={false}
               showMarker
               proximityRadius={100}
               maxShift={30}
-              falloff="sharp"
+              falloff="smooth"
               markerLength={60}
               markerGap={0}
               tickScale={0}
@@ -50,6 +51,7 @@ export default function Now() {
               smoothing={100}
               defaultActive={0}
               onItemClick={(index, label) => console.log(index, label)}
+
             />
           </div>
 
@@ -60,7 +62,7 @@ export default function Now() {
               <h1 className="text-4xl font-bold text-white text-center font-mono">
                 now
               </h1>
-              <p>
+              <p className="text-md text-400 text-center font-mono mt-4">
                 testingfortestingtestsitneiorgnfsdorbnfvodfbn
               </p>
             </div>
