@@ -57,7 +57,7 @@ export default function home() {
           <div className="max-w-4xl w-full text-center">
 
             <BlurText
-              text="Making things as to not be useless slowly but surely"
+              text="testingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtesting"
               delay={140}
               animateBy="words"
               direction="top"
@@ -65,7 +65,7 @@ export default function home() {
               className="text-[clamp(3rem,8vw,6.5rem)] font-extrabold tracking-tight text-white mb-6 leading-[0.95] font-mono"
             />
 
-
+          
               <p className="text-[clamp(1.25rem,3vw,2rem)] font-medium tracking-tight text-white mb-6 leading-relaxed font-mono">
                 14-year-old developer and aspiring ASIC engineer. "All truly strong people are kind"
               </p>
