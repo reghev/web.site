@@ -67,7 +67,7 @@ export default function home() {
 
 
               <p className="text-[clamp(1.25rem,3vw,2rem)] font-medium tracking-tight text-white mb-6 leading-relaxed font-mono">
-                14-year-old developer, hacker, amateur powerlifter and bodybuilder. "The dream of a person defines more than themselves, but the entire world for who they choose to use them as their canvas."
+                14-year-old developer and aspiring ASIC engineer. "All truly strong people are kind"
               </p>
 
           </div>
