@@ -5,7 +5,7 @@ import LineSidebar from '../../components/LineSidebar';
 
 
 export default function Now() {
-  const items = ['30/11/2026'];
+  const items = ['1/12/2026', '30/11/2026'];
 
   return (
     <div className="min-h-screen flex flex-col justify-between bg-black relative overflow-hidden">
@@ -56,6 +56,17 @@ export default function Now() {
           </div>
 
           <div className="flex-1 flex flex-col items-center justify-center gap-[48px] pl-6">
+            <div
+              className="flex items-center justify-center w-full max-w-2xl min-h-[140px] rounded-xl border border-zinc-800/80 bg-zinc-950/75 backdrop-blur-md p-6 shadow-2xl"
+            >
+              <h1 className="text-4xl font-bold text-white text-center font-mono">
+                now
+              </h1>
+              <p className="text-md text-400 text-center font-mono mt-4">
+                testingfortestingtestsitneiorgnfsdorbnfvodfbn
+              </p>
+            </div>
+
             <div
               className="flex items-center justify-center w-full max-w-2xl min-h-[140px] rounded-xl border border-zinc-800/80 bg-zinc-950/75 backdrop-blur-md p-6 shadow-2xl"
             >
