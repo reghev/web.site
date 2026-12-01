@@ -56,11 +56,11 @@ export default function Now() {
           <div className="flex-1 flex flex-col items-center justify-center gap-16 pl-8">
             <div className="relative flex flex-col justify-between w-full max-w-4xl h-[260px] rounded-xl border border-zinc-800/80 bg-zinc-950/75 backdrop-blur-md p-8 shadow-2xl">
               <h1 className="text-2xl font-bold text-white text-left font-mono">
-                now
+                nothing happened today
               </h1>
               <div className="flex-1 flex items-center justify-center">
                 <p className="text-base text-zinc-400 text-center font-mono break-all">
-                  testingfortestingtestsitneiorgnfsdorbnfvodfbn
+                  still working on crossroads projects
                 </p>
               </div>
             </div>
