@@ -44,7 +44,7 @@ export default function about() {
           <div className="max-w-4xl mx-auto">
             <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-3xl p-10">
               <h2 className="text-3xl text-white font-semibold mb-6 font-mono text-xs text-gray-400">
-                Hi, I'm Raghav
+                Hi, I'm raghav
               </h2>
               <p className="text-gray-300 text-lg leading-relaxed font-mono text-xs text-gray-400">
                 I've been coding since about 10 years old and then built my first pc at 11. I started lifting at 12 and did my first powerlifting meet at 13, right now im working on renovating this website because its not what i want it to be.
