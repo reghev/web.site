@@ -8,6 +8,9 @@ export default function Now() {
 
   return (
     <div className="min-h-screen flex flex-col justify-between bg-black relative overflow-x-hidden">
+            <div className="relative z-10 w-full">
+        <Navigation />
+      </div>
       <div className="fixed inset-0 pointer-events-none z-0">
         <Waves
           lineColor="#0F0F0F"
@@ -24,9 +27,7 @@ export default function Now() {
         />
       </div>
 
-      <div className="relative z-10 w-full">
-        <Navigation />
-      </div>
+
 
       <main className="relative z-10 flex-1 flex items-center justify-center w-full px-6 md:px-16 py-24">
         <div className="relative flex items-center w-full max-w-7xl">
