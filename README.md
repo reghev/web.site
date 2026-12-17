@@ -15,3 +15,4 @@ I USED A TON OF COMPONENTS FROM REACTBITS.DEV CHECK THEM OUT
 <img width="1782" height="1021" alt="image" src="https://github.com/user-attachments/assets/73246188-0f3c-41b6-b83f-555dafcbad8e" />
 
 
+This is my personal website that i've been working on since december 2025 for hackclubs midnight, overall it definitely made me a better coder and way more dedicated
